@@ -23,7 +23,7 @@ def printTree(treeRoot):
 
 lexar = l.Lexar()
 
-sc = "1+3*4"
+sc = "1*3+2*3+3/8-7*5"
 
 lexar = lexar.TOKENIZE(sc)
 tree = parser(lexar)
@@ -31,7 +31,3 @@ tree = parser(lexar)
 print(lexar)
 
 printTree(tree)
-
-
-
-
